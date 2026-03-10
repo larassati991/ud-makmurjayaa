@@ -3,39 +3,60 @@
 @section('title', 'Beranda - UD Makmur Jaya Daging')
 
 @section('content')
-<!-- Top banner / header -->
-<section class="bg-green-600 text-white">
-    <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
-        <div class="text-center md:text-left">
-            <div class="text-sm font-medium">Siap suplai daging ke seluruh Indonesia</div>
-            <div class="text-xs mt-1 opacity-90">Dipercaya mitra aktif</div>
-        </div>
-        <div class="mt-3 md:mt-0">
-            <a href="#contact" class="inline-block bg-white text-green-600 px-4 py-2 rounded font-medium hover:bg-gray-100">Hubungi Kami</a>
-        </div>
-    </div>
-</section>
-
 <!-- Hero -->
-<section class="container mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
-    <div>
-        <h1 class="text-3xl md:text-4xl font-bold text-green-800">UD Makmur Jaya Daging</h1>
-        <p class="mt-3 text-gray-700">Penyedia daging segar dan olahan untuk kebutuhan bisnis kuliner Anda — terpercaya, higienis, dan siap kirim ke seluruh Indonesia.</p>
-        <div class="mt-6 flex gap-3">
-            <a href="#products" class="px-5 py-3 bg-green-600 text-white rounded hover:bg-green-700">Lihat Produk</a>
-            <a href="#categories" class="px-5 py-3 border border-green-600 text-green-600 rounded hover:bg-green-50">Kategori</a>
+<section class="relative w-full" style="min-height: 550px;">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://tokodagingkita.com/wp-content/uploads/2025/08/image-10-1.webp');"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(75,13,20,0.75) 0%, rgba(0,0,0,0.35) 60%);"></div>
+
+    <div class="relative container mx-auto px-4 py-28 h-full flex items-center">
+        <div class="max-w-2xl text-white">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Siap Suplai Daging ke Seluruh Nusantara</h1>
+            <p class="mt-4 text-lg opacity-90">3000+ Mitra Aktif dari toko ritel, reseler, restoran, SPPG dll.</p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                <a href="#products" class="inline-flex items-center gap-2 px-5 py-3 bg-amber-600 text-white rounded shadow">Cek Katalog Produk</a>
+                <a href="https://wa.me/{{ $whatsapp }}" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 bg-white text-green-700 rounded shadow">Konsultasi Via WA</a>
+            </div>
         </div>
-    </div>
-    <div class="order-first md:order-last">
-        <img src="https://via.placeholder.com/800x520?text=UD+Makmur+Jaya+Daging" alt="hero" class="w-full rounded shadow-md">
     </div>
 </section>
 
 <!-- Komitmen -->
-<section class="bg-white py-10 border-t border-b">
+<section class="py-16 bg-gray-50">
     <div class="container mx-auto px-4">
-        <h2 class="text-2xl font-semibold text-green-800">Komitmen kami</h2>
-        <p class="mt-3 text-gray-600">Berkomitmen menjadi supplier daging terbaik bisnis kuliner. UD MAKMUR JAYA DAGING menyediakan berbagai pilihan daging lokal dan impor.</p>
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#5a1f24] mb-4">Komitmen Kami untuk Bisnis HORECA</h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto">Berkomitmen menjadi supplier daging terbaik bisnis kuliner Indonesia.</p>
+            <p class="text-base text-gray-600 mt-2">UD MAKMUR JAYA DAGING menyediakan berbagai pilihan daging lokal dan impor.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-lg p-8 shadow-md hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-[#5a1f24] rounded-lg flex items-center justify-center mb-6">
+                    <span class="text-3xl text-white">✓</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#5a1f24] mb-3">Halal Bersertifikat</h3>
+                <p class="text-gray-600">Diproses sesuai syariat Islam dan telah memiliki sertifikasi halal resmi.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-lg p-8 shadow-md hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-[#5a1f24] rounded-lg flex items-center justify-center mb-6">
+                    <span class="text-3xl text-white">✓</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#5a1f24] mb-3">Standar Higienis</h3>
+                <p class="text-gray-600">Menjaga kualitas dan higienitas produk daging hingga sampai ke tangan Mitra.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-lg p-8 shadow-md hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-[#5a1f24] rounded-lg flex items-center justify-center mb-6">
+                    <span class="text-3xl text-white">✓</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#5a1f24] mb-3">Cold Supply Chain</h3>
+                <p class="text-gray-600">Solusi dapur skala besar dengan sistem distribusi cold chain yang optimal.</p>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -103,18 +124,6 @@
                 <div class="text-sm text-gray-600 mt-2">"Membantu skala usaha kuliner kami dengan pasokan stabil dan variasi produk yang luas."</div>
             </div>
         </div>
-    </div>
-</section>
-
-<!-- Tanya Toko + WhatsApp -->
-<section id="contact" class="bg-green-50 py-10 border-t border-b">
-    <div class="container mx-auto px-4">
-        <h3 class="text-xl font-semibold text-green-800 mb-3">Tanya Toko</h3>
-        <p class="text-gray-600 mb-4">Untuk pertanyaan seputar produk, stok, atau pemesanan, hubungi kami via WhatsApp.</p>
-        <a href="https://wa.me/{{ $whatsapp }}" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 bg-green-600 text-white rounded hover:bg-green-700">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.8 11.8 0 0012 0C5.37 0 .09 5.26.09 11.9a11.6 11.6 0 001.6 5.7L0 24l6.56-1.7a11.88 11.88 0 005.44 1.27h.02c6.63 0 11.91-5.26 11.91-11.9 0-3.18-1.24-6.17-3.51-8.37zM12 21.6a9.5 9.5 0 01-4.84-1.36l-.35-.21-3.9 1.01 1.04-3.8-.22-.38A9.46 9.46 0 012.6 11.9 9.42 9.42 0 1112 21.6z"/><path d="M17.36 14.22l-1.94-.56a.94.94 0 00-1.02.27l-.72.88a7.47 7.47 0 01-3.56-3.13l.9-.73a.95.95 0 00.28-1.02L9.7 6.56A.95.95 0 008.74 6H6.02a.95.95 0 00-.96.95 6.52 6.52 0 006.5 6.5c.45 0 .89-.05 1.32-.15l.9.14a.95.95 0 00.9-.92v-1.8a.95.95 0 00-.32-.72z"/></svg>
-            Chat WhatsApp
-        </a>
     </div>
 </section>
 
